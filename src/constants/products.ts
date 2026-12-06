@@ -1,11 +1,4 @@
-export interface CatalogProduct {
-  name: string;
-  unit: string;
-  mrp: number;
-  distributorRate: number;
-  farmerRate: number;
-  gst: number;
-}
+import { CatalogProduct } from '../types/billing';
 
 export const DEFAULT_PRODUCTS: CatalogProduct[] = [
   { name: 'Free Tox (5 Ltr)', unit: '5 Ltr', mrp: 2007, distributorRate: 900, farmerRate: 1250, gst: 18 },
