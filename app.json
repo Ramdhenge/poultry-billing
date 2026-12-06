@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Poultry Billing",
+    "slug": "poultry-billing",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.vetprime.poultrybilling",
+      "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "018176c8-24cb-4e4d-9515-87e341de2826"
+      }
+    }
+  }
+}
