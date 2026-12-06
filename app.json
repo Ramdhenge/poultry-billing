@@ -4,10 +4,20 @@
     "slug": "poultry-billing",
     "version": "1.0.0",
     "orientation": "portrait",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#085B7D"
+    },
     "android": {
       "package": "com.vetprime.poultrybilling",
-      "versionCode": 1
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#085B7D"
+      }
     },
     "extra": {
       "eas": {
